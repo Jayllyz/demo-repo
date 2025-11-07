@@ -20,26 +20,14 @@ This project was created with [Better-T-Stack](https://github.com/AmanVarshney01
 
 First, install the dependencies:
 
-```bash
+```bash 
 bun install
 ```
 ## Database Setup
-
-This project uses SQLite with Prisma.
-
-1. Start the local SQLite database:
+1. Generate the Prisma client and push the schema:
 ```bash
-cd apps/server && bun run db:local
+bun run db:generate && bun run db:push
 ```
-
-
-2. Update your `.env` file in the `apps/server` directory with the appropriate connection details if needed.
-
-3. Generate the Prisma client and push the schema:
-```bash
-bun run db:push
-```
-
 
 Then, run the development server:
 
@@ -49,11 +37,6 @@ bun run dev
 
 Open [http://localhost:3001](http://localhost:3001) in your browser to see the web application.
 The API is running at [http://localhost:3000](http://localhost:3000).
-
-
-
-
-
 
 
 ## Project Structure
@@ -68,14 +51,3 @@ my-better-t-app/
 │   ├── auth/        # Authentication configuration & logic
 │   └── db/          # Database schema & queries
 ```
-
-## Available Scripts
-
-- `bun run dev`: Start all applications in development mode
-- `bun run build`: Build all applications
-- `bun run dev:web`: Start only the web application
-- `bun run dev:server`: Start only the server
-- `bun run check-types`: Check TypeScript types across all apps
-- `bun run db:push`: Push schema changes to database
-- `bun run db:studio`: Open database studio UI
-- `bun run check`: Run Biome formatting and linting
