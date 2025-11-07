@@ -86,7 +86,7 @@
         "zod": "catalog:",
       },
       "devDependencies": {
-        "prisma": "^6.15.0",
+        "prisma": "^6.19.0",
         "tsdown": "catalog:",
       },
       "peerDependencies": {
